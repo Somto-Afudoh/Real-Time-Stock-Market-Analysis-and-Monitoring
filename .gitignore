@@ -1,4 +1,5 @@
 .env
 .venv
-vnv
+venv/
 __pycache__
+*.log
